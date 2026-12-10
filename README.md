@@ -4,9 +4,8 @@ Companion write-up for my YouTube tutorial on using **HAO Patcher** to build a *
 
 > **Status: experimental.** This is a record of what worked on *my* machine, not a supported install guide. My Golden Gate install boots, but it is slow and has glitches I'm still working on. Expect to troubleshoot.
 
-📺 **Video:** `<add YouTube link>`
+📺 **Video:** <https://youtu.be/fYDLg3hQpcs>
 📝 **Prompt I used with Claude:** [jump to the prompt](#the-prompt-i-used)
-🎙️ **Script:** [`SCRIPT.md`](SCRIPT.md)
 
 ---
 
