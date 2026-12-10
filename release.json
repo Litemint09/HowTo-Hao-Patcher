@@ -1,0 +1,145 @@
+{
+ "format": 1,
+ "model": "Mac15,14",
+ "board_id": "Mac-27AD2F918AE68F61",
+ "cpu": "Intel(R) Core(TM) i5-5200U CPU @ 2.20GHz",
+ "memory_bytes": 4294967296,
+ "machine": "x86_64",
+ "gpu": [
+  {
+   "vendor": "8086",
+   "device": "1616",
+   "class": "0300",
+   "role": "gpu",
+   "name": "Intel HD Graphics 5500"
+  }
+ ],
+ "wifi": [],
+ "audio": [
+  {
+   "vendor": "8086",
+   "device": "160c",
+   "class": "0403",
+   "role": "audio",
+   "name": "pci8086,160c"
+  },
+  {
+   "vendor": "8086",
+   "device": "9ca0",
+   "class": "0403",
+   "role": "audio",
+   "name": "pci8086,9ca0"
+  }
+ ],
+ "matched": [],
+ "oclp_patchsets": [],
+ "patchsets_source": "device rules (tools/hao/data/detect-rules.json)",
+ "packs": [
+  "base"
+ ],
+ "proven": {
+  "base": false
+ },
+ "proven_model": false,
+ "notes": [
+  "no recorded OCLP profile for Mac15,14: patch sets come from device rules, not OCLP",
+  "no rule for gpu 8086:1616 (Intel HD Graphics 5500): its hardware gets no pack",
+  "no rule for audio 8086:160c (pci8086,160c): its hardware gets no pack",
+  "no rule for audio 8086:9ca0 (pci8086,9ca0): its hardware gets no pack",
+  "packs not proven on Mac15,14: base"
+ ],
+ "firmware_vendor": "American Megatrends",
+ "cpu_features": [
+  "ACPI",
+  "ADX",
+  "AES",
+  "APIC",
+  "AVX1.0",
+  "AVX2",
+  "BMI1",
+  "BMI2",
+  "CLFSH",
+  "CMOV",
+  "CX16",
+  "CX8",
+  "DE",
+  "DS",
+  "DSCPL",
+  "DTES64",
+  "ERMS",
+  "EST",
+  "F16C",
+  "FMA",
+  "FPU",
+  "FPU_CSDS",
+  "FXSR",
+  "HTT",
+  "IBRS",
+  "INVPCID",
+  "IPT",
+  "L1DF",
+  "MCA",
+  "MCE",
+  "MDCLEAR",
+  "MMX",
+  "MON",
+  "MOVBE",
+  "MSR",
+  "MTRR",
+  "OSXSAVE",
+  "PAE",
+  "PAT",
+  "PBE",
+  "PCID",
+  "PCLMULQDQ",
+  "PDCM",
+  "PGE",
+  "POPCNT",
+  "PSE",
+  "PSE36",
+  "RDRAND",
+  "RDSEED",
+  "RDWRFSGS",
+  "SEGLIM64",
+  "SEP",
+  "SMAP",
+  "SMEP",
+  "SS",
+  "SSBD",
+  "SSE",
+  "SSE2",
+  "SSE3",
+  "SSE4.1",
+  "SSE4.2",
+  "SSSE3",
+  "STIBP",
+  "TM",
+  "TM2",
+  "TPR",
+  "TSC",
+  "TSCTMR",
+  "TSC_THREAD_OFFSET",
+  "VME",
+  "VMX",
+  "X2APIC",
+  "XSAVE"
+ ],
+ "unknown": [
+  {
+   "role": "gpu",
+   "device": "8086:1616",
+   "name": "Intel HD Graphics 5500"
+  },
+  {
+   "role": "audio",
+   "device": "8086:160c",
+   "name": "pci8086,160c"
+  },
+  {
+   "role": "audio",
+   "device": "8086:9ca0",
+   "name": "pci8086,9ca0"
+  }
+ ],
+ "target": null
+}
