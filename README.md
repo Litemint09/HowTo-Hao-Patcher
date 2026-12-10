@@ -76,7 +76,7 @@ python3.14 -I -B tools/hao/hao detect --out release.json
    - download and stage the build inputs
    - boot QEMU and build the Golden Gate image for your hardware
    - customize the EFI for the target machine
-   - write the image to a USB drive or external SSD
+   - write the image to a USB drive or external SSD (this can be your storage of the target computer)
 5. The QEMU build is the long part. It took me about **6.5 hours**. Use `caffeinate -i` so the Mac doesn't sleep partway through.
 
 ## The prompt I used
